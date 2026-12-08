@@ -1,0 +1,49 @@
+DATA CLEANING AND VALIDATION REPORT
+=============================================
+Original number of rows: 30
+Rows after duplicate removal: 29
+Duplicate records removed: 1
+Missing customer names replaced: 2
+Negative prices corrected: 1
+Invalid email addresses corrected: 1
+Invalid or missing order dates: 1
+Invalid or missing shipping dates: 0
+
+SCHEMA VALIDATION
+---------------------------------------------
+Column names and order are correct: PASS
+Order IDs are present and unique: PASS
+Price column has a numeric data type: PASS
+Quantity column has an integer data type: PASS
+Date columns have datetime data types: PASS
+Valid prices are non-negative: PASS
+Valid quantities are positive: PASS
+Order dates do not occur after shipping dates: PASS
+
+MISSING VALUES AFTER CLEANING
+---------------------------------------------
+order_id          0
+customer_name     0
+product           0
+category          0
+price             3
+quantity          0
+order_date        1
+shipping_date     0
+payment_method    0
+customer_email    3
+
+FINAL DATA TYPES
+---------------------------------------------
+order_id                     str
+customer_name                str
+product                      str
+category                     str
+price                    float64
+quantity                   Int64
+order_date        datetime64[us]
+shipping_date     datetime64[us]
+payment_method               str
+customer_email               str
+
+END OF REPORT

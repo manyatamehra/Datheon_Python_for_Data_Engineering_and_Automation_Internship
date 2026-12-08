@@ -1,0 +1,30 @@
+order_id,customer_name,product,category,price,quantity,order_date,shipping_date,payment_method,customer_email
+ORD001,Aarav Sharma,Laptop,Electronics,45000.0,1,2026-05-12,2026-05-15,Credit Card,aarav@gmail.com
+ORD002,Priya Verma,Smartphone,Electronics,1200.0,2,2026-05-13,2026-05-18,UPI,priya@gmail.com
+ORD003,Rahul Mehta,Headphones,Accessories,2500.0,1,2026-05-14,2026-05-17,Debit Card,rahul@gmail.com
+ORD004,Ananya Singh,Office Chair,Furniture,,1,2026-05-15,2026-05-20,UPI,ananya@gmail.com
+ORD005,Vikram Patel,Keyboard,Accessories,1800.0,2,2026-05-16,2026-05-21,Cash,vk.patel@gmail.com
+ORD006,Unknown,Monitor,Electronics,12000.0,1,2026-05-17,2026-05-22,Credit Card,monitorbuyer@gmail.com
+ORD007,Neha Gupta,Mouse,Accessories,850.0,3,2026-05-18,2026-05-21,UPI,
+ORD008,Rohan Das,Desk,Furniture,8500.0,1,2026-05-19,2026-05-25,Debit Card,rohan@gmail.com
+ORD010,Meera Joshi,Tablet,Electronics,25000.0,1,2026-05-21,2026-05-26,UPI,meera@gmail.com
+ORD011,Kabir Khan,USB Cable,Accessories,350.0,4,2026-05-22,2026-05-25,Cash,kabir@gmail.com
+ORD012,Sana Ali,Books,Stationery,1200.0,2,2026-05-23,2026-05-28,UPI,sana@gmail.com
+ORD013,Arjun Rao,Printer,Electronics,15500.0,1,2026-05-24,2026-05-29,Credit Card,arjun@gmail.com
+ORD014,Isha Kapoor,Notebook,Stationery,150.0,10,2026-05-25,2026-05-27,UPI,isha@gmail.com
+ORD015,Dev Malhotra,Table,Furniture,,1,2026-05-26,2026-05-31,Debit Card,dev@gmail.com
+ORD016,Simran Kaur,Water Bottle,Accessories,500.0,2,2026-05-27,2026-06-01,Cash,simran@gmail.com
+ORD017,Aditya Bose,Smartwatch,Electronics,5999.0,1,2026-05-28,2026-06-02,UPI,aditya@gmail.com
+ORD018,Riya Nair,Pen Set,Stationery,,5,2026-05-29,2026-06-03,UPI,riya@gmail.com
+ORD019,Manav Shah,Sofa,Furniture,32000.0,1,2026-05-30,2026-06-05,Credit Card,manav@gmail.com
+ORD020,Tara Sen,Camera,Electronics,45000.0,1,2026-05-31,2026-06-05,Debit Card,
+ORD021,Om Prakash,External Drive,Electronics,6500.0,2,2026-06-01,2026-06-06,UPI,om@gmail.com
+ORD022,Diya Roy,Wall Clock,Home Decor,1800.0,1,,2026-06-07,Cash,diya@gmail.com
+ORD023,Rehan Ahmed,Backpack,Accessories,2200.0,1,2026-06-03,2026-06-08,UPI,rehan@gmail.com
+ORD024,Anika Sethi,Study Lamp,Home Decor,950.0,2,2026-06-04,2026-06-09,Credit Card,anika@gmail.com
+ORD025,Unknown,Smartphone,Electronics,18000.0,1,2026-06-05,2026-06-10,UPI,
+ORD026,Vihaan Reddy,Monitor,Electronics,14000.0,1,2026-06-06,2026-06-11,Debit Card,vihaan@gmail.com
+ORD027,Myra Dutta,Headphones,Accessories,3200.0,1,2026-06-07,2026-06-12,UPI,myra@gmail.com
+ORD028,Arnav Jain,Office Chair,Furniture,7500.0,1,2026-06-08,2026-06-13,Credit Card,arnav@gmail.com
+ORD029,Kiara Bose,Keyboard,Accessories,1250.0,2,2026-06-09,2026-06-14,UPI,kiara@gmail.com
+ORD030,Zoya Mir,Tablet,Electronics,22000.0,1,2026-06-10,2026-06-15,Cash,zoya@gmail.com
